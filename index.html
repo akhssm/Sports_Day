@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Day - Callback Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Sports Day — Callback Simulation</h1>
+    <p class="lead">A demo that runs OpeningCeremony → Race100M → LongJump → HighJump → AwardCeremony using callbacks. Check console and logs below.</p>
+
+    <div class="controls">
+      <button id="startBtn">Start Sports Day</button>
+      <button id="resetBtn" class="secondary">Reset Scores</button>
+      <div class="muted">Tip: Open your browser console (F12) to see detailed logs.</div>
+    </div>
+
+    <div class="scoreboard" id="scoreboard"></div>
+    <div class="logs" id="logArea">Logs will appear here...</div>
+
+    <footer>Made for practice — uses <code>prompt()</code> for HighJump input. If you cancel, that event is treated as skipped.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
